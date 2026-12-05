@@ -12,8 +12,8 @@ const set=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
 
 export default function App(){
   const [s,setS]=useState('map')
-  const [seen,setSeen]=useState(()=>get('yt-seen',[]))
-  const [done,setDone]=useState(()=>get('yt-done',false))
+  const [seen,setSeen]=useState([])
+  const [done,setDone]=useState(false)
   const [hint,setHint]=useState(true)
 
   useEffect(()=>{
